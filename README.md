@@ -15,6 +15,7 @@ Usage, from the page:
 var film = PulseFilms.mc1994({ name: 'Member', no1: 'O Holy Night', last: 'Silent Night', onDone: function (r) {} });
 film.ready.then(...);          // prepare while the member ranks
 film.setBallot({ no1, last }); // at lock-in
+film.warm();                   // as the save goes out (optional, play() does it too)
 film.play();                   // after the ballot is saved
 ```
 
